@@ -1,7 +1,7 @@
 {
   "sourceSite": "https://www.jacquelinetrinhjuarez.com/",
   "checkedOn": "2026-11-07",
-  "downloadNotes": "CDN images resized to at most 2500 pixels wide; original aspect ratios preserved, no crop. Fixed JPG imports converted from PNG/WebP when needed. Headshot/Resume assets replaced with supplied originals; the resume preview is rendered from the supplied PDF. Existing gallery order retained; repeated original photos appear once per gallery.",
+  "downloadNotes": "CDN images resized to at most 2500 pixels wide; original aspect ratios preserved, no crop. Fixed JPG imports converted from PNG/WebP when needed. Headshot and resume assets use supplied images. Existing gallery order retained; repeated original photos appear once per gallery.",
   "images": [
     {
       "file": "src/assets/site-images/about/about-intro-portrait.jpg",
@@ -470,12 +470,11 @@
       "sha256": "357c585f577d97d5f6b1e1f3f62b6ad4eb3276ddfa14ee12a9c30d7e6814821d"
     },
     {
-      "file": "src/assets/site-images/headshot-resume/resume-preview.jpg",
-      "sourceFile": "Jacqueline Trinh-Juarez Resume.pdf",
-      "generatedFrom": "public/downloads/jacqueline-trinh-juarez-resume.pdf",
-      "localDimensions": "1728x2159",
-      "notes": "Complete PDF page rendered at three pixels per point, without cropping.",
-      "sha256": "f698774a027e7b66c3872e22f08b03a50b3c95c1c8c0744a95a302adbf76cd23"
+      "file": "src/assets/site-images/headshot-resume/resume-preview.png",
+      "sourceFile": "Supplied resume image",
+      "localDimensions": "1192x1474",
+      "notes": "Full image at original resolution. The PDF embeds the same pixels.",
+      "sha256": "2a3ec2fb80ce1829c8df4e6122ae719d5fd8a390cc05d23bea5d1642132b560b"
     }
   ],
   "videos": [
@@ -495,9 +494,10 @@
   "documents": [
     {
       "file": "public/downloads/jacqueline-trinh-juarez-resume.pdf",
-      "sourceFile": "Jacqueline Trinh-Juarez Resume.pdf",
-      "notes": "Supplied PDF copied byte-for-byte.",
-      "sha256": "be79e45869d0564b4801b6bad80dd0e2e2f2359866e06b7f252a0654d68b310e"
+      "sourceFile": "Supplied resume image",
+      "generatedFrom": "src/assets/site-images/headshot-resume/resume-preview.png",
+      "notes": "Single-page PDF with the full image and a selectable text layer.",
+      "sha256": "3380eced0d93f806996045a385283991a4c9ba8839bfe345c722f6611ceffe9a"
     }
   ]
 }

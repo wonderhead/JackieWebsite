@@ -1,7 +1,7 @@
 import { ArrowDownToLine, ArrowUpRight, FileText } from 'lucide-react'
 import primaryHeadshot from '../assets/site-images/headshot-resume/primary-headshot.jpg'
 import alternateHeadshot from '../assets/site-images/headshot-resume/alternate-headshot.jpg'
-import resumePreview from '../assets/site-images/headshot-resume/resume-preview.jpg'
+import resumePreview from '../assets/site-images/headshot-resume/resume-preview.png'
 import { PageHeading } from '../components/PageHeading'
 import { siteContent } from '../content/siteContent'
 import { publicAsset } from '../lib/paths'

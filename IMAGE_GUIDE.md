@@ -13,7 +13,7 @@ Replace the existing file and keep its exact filename. JPG, PNG, WebP, and AVIF 
 | `src/assets/site-images/about/about-story-gallery/09-teaching-class.webp` | About page “Beyond the stage” photo and story gallery | Full classroom photo; no forced crop | Replace the file, or update the `teachingPhoto` import in `src/pages/AboutPage.tsx` to choose another image |
 | `src/assets/site-images/headshot-resume/primary-headshot.jpg` | Primary headshot card | Complete portrait contained within the preview | Replace the file |
 | `src/assets/site-images/headshot-resume/alternate-headshot.jpg` | Alternate headshot card | Complete portrait contained within the preview | Replace the file |
-| `src/assets/site-images/headshot-resume/resume-preview.jpg` | Resume card | Complete resume image, matching the PDF download | Replace alongside the PDF |
+| `src/assets/site-images/headshot-resume/resume-preview.png` | Resume card | Complete resume image, matching the PDF download | Replace alongside the PDF |
 | `src/assets/site-images/contact/contact-banner.jpg` | Contact introduction, beside the contact details | Original portrait proportions; no wide banner crop | Replace the file |
 
 The source portfolio is **https://www.jacquelinetrinhjuarez.com/** (not jackietrinhjuarez.com). Its Home, About, Headshot/Resume, Media, and Contact pages were checked on November 7, 2026. The local images were initially refreshed from their direct Squarespace CDN URLs, at up to 2500 pixels wide without cropping or stretching. Smaller source images retain their original resolution. Fixed JPG imports are converted to JPEG where necessary; gallery files keep the format returned by the CDN.
@@ -50,9 +50,9 @@ The About gallery uses the same continuous reel as the Media studio photos, at u
 2. Name it `jacqueline-trinh-juarez-resume.pdf`.
 3. Replace `public/downloads/jacqueline-trinh-juarez-resume.pdf`.
 4. Do not change the filename; both View and Download will update automatically.
-5. Update `src/assets/site-images/headshot-resume/resume-preview.jpg` to match.
+5. Update `src/assets/site-images/headshot-resume/resume-preview.png` to match.
 
-The current PDF is the supplied `Jacqueline Trinh-Juarez Resume.pdf`, copied without modification. Its preview is rendered from the complete first page at three times the PDF's point dimensions. Replace both files together when a newer resume is available.
+The current preview and PDF use the same full-page resume image. The PDF also includes selectable text.
 
 ## Text, links, and video URLs
 
