@@ -1,7 +1,7 @@
 {
   "sourceSite": "https://www.jacquelinetrinhjuarez.com/",
   "checkedOn": "2026-11-07",
-  "downloadNotes": "CDN images resized to at most 2500 pixels wide; original aspect ratios preserved, no crop. Fixed JPG imports converted from PNG/WebP when needed. Headshot and resume assets use supplied images. Existing gallery order retained; repeated original photos appear once per gallery.",
+  "downloadNotes": "CDN images resized to at most 2500 pixels wide; original aspect ratios preserved, no crop. Fixed JPG imports converted from PNG/WebP when needed. Headshots and the resume PDF use supplied files. Existing gallery order retained; repeated original photos appear once per gallery.",
   "images": [
     {
       "file": "src/assets/site-images/about/about-intro-portrait.jpg",
@@ -471,10 +471,10 @@
     },
     {
       "file": "src/assets/site-images/headshot-resume/resume-preview.png",
-      "sourceFile": "Supplied resume image",
-      "localDimensions": "1201x1478",
-      "notes": "Full image at original resolution. The PDF embeds the same pixels.",
-      "sha256": "2d3b830c9b992c13afb5680a4a7d8690a3918f510c5c22972ec0122d9aab42db"
+      "generatedFrom": "public/downloads/jacqueline-trinh-juarez-resume.pdf",
+      "localDimensions": "1728x2160",
+      "notes": "Full PDF page rendered at three pixels per point.",
+      "sha256": "025bccb45933c51827543dc6b8919ba1c0264d9b4166e8ef5bd12441509a9865"
     }
   ],
   "videos": [
@@ -494,10 +494,9 @@
   "documents": [
     {
       "file": "public/downloads/jacqueline-trinh-juarez-resume.pdf",
-      "sourceFile": "Supplied resume image",
-      "generatedFrom": "src/assets/site-images/headshot-resume/resume-preview.png",
-      "notes": "Single-page PDF with the full image and a selectable text layer.",
-      "sha256": "da8f8ea74d6e0d9b9264cbcbc6b08c16a0bce65c6e5f0bc5388bd7dc46811596"
+      "sourceFile": "Brown Simple Photo Acting Resume (8.5 × 11 in) (Resume) (8 × 10 in) (7.5 × 9.5 in) (8 x 10 in).pdf",
+      "notes": "Original single-page PDF with selectable text.",
+      "sha256": "4b976c991bcf6557c8a6c9023b21190b1666b0736b65bf0536b17a324187978c"
     }
   ]
 }

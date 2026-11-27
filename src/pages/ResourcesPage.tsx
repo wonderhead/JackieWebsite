@@ -1,4 +1,4 @@
-import { ArrowDownToLine, ArrowUpRight, FileText } from 'lucide-react'
+import { ArrowDownToLine, ArrowUpRight } from 'lucide-react'
 import primaryHeadshot from '../assets/site-images/headshot-resume/primary-headshot.jpg'
 import alternateHeadshot from '../assets/site-images/headshot-resume/alternate-headshot.jpg'
 import resumePreview from '../assets/site-images/headshot-resume/resume-preview.png'
@@ -8,40 +8,36 @@ import { publicAsset } from '../lib/paths'
 
 interface ResourceCardProps {
   title: string
-  type: string
   href: string
-  preview?: string
+  preview: string
   downloadName: string
   revealDelay: number
+  isDocument?: boolean
 }
 
-function ResourceCard({ title, type, href, preview, downloadName, revealDelay }: ResourceCardProps) {
+function ResourceCard({ title, href, preview, downloadName, revealDelay, isDocument }: ResourceCardProps) {
+  const previewClass = isDocument
+    ? 'resource-card__preview resource-card__preview--document'
+    : 'resource-card__preview'
+
   return (
     <article className="resource-card" data-reveal="up" data-reveal-delay={revealDelay}>
       <a
-        className="resource-card__preview"
+        className={previewClass}
         href={href}
         target="_blank"
         rel="noopener noreferrer"
         aria-label={`Open ${title} in a new tab`}
       >
-        {preview ? (
-          <img src={preview} alt={`${title} preview`} loading="lazy" decoding="async" />
-        ) : (
-          <div className="resource-card__document">
-            <FileText aria-hidden="true" />
-            <span>PDF</span>
-            <p>Resume placeholder</p>
-          </div>
-        )}
+        <img src={preview} alt={`${title} preview`} loading="lazy" decoding="async" />
         <span className="resource-card__open" aria-hidden="true">
           <ArrowUpRight />
         </span>
       </a>
       <div className="resource-card__details">
         <div>
-          <p>{type}</p>
           <h2>{title}</h2>
+          {isDocument && <p>PDF document</p>}
         </div>
         <a className="resource-card__download" href={href} download={downloadName}>
           <ArrowDownToLine aria-hidden="true" /> Download
@@ -59,24 +55,19 @@ export function ResourcesPage() {
 
   return (
     <div className="resources-page">
-      <PageHeading
-        eyebrow={resources.eyebrow}
-        title={resources.heading}
-        introduction={resources.introduction}
-      />
+      <PageHeading title={resources.heading} />
 
-      <section className="resource-grid shell" aria-label="Downloadable press materials">
+      <section className="resource-grid shell" aria-label="Headshot and resume downloads">
         <ResourceCard
           title={resources.resumeLabel}
-          type="PDF document"
           href={resumeUrl}
           preview={resumePreview}
           downloadName="jacqueline-trinh-juarez-resume.pdf"
           revealDelay={0}
+          isDocument
         />
         <ResourceCard
           title={resources.primaryHeadshotLabel}
-          type="High-resolution photograph"
           href={primaryHeadshot}
           preview={primaryHeadshot}
           downloadName="jacqueline-trinh-juarez-primary-headshot.jpg"
@@ -84,7 +75,6 @@ export function ResourcesPage() {
         />
         <ResourceCard
           title={resources.alternateHeadshotLabel}
-          type="High-resolution photograph"
           href={alternateHeadshot}
           preview={alternateHeadshot}
           downloadName="jacqueline-trinh-juarez-alternate-headshot.jpg"

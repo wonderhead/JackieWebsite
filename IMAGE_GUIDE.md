@@ -18,7 +18,7 @@ Replace the existing file and keep its exact filename. JPG, PNG, WebP, and AVIF 
 
 The source portfolio is **https://www.jacquelinetrinhjuarez.com/** (not jackietrinhjuarez.com). Its Home, About, Headshot/Resume, Media, and Contact pages were checked on November 7, 2026. The local images were initially refreshed from their direct Squarespace CDN URLs, at up to 2500 pixels wide without cropping or stretching. Smaller source images retain their original resolution. Fixed JPG imports are converted to JPEG where necessary; gallery files keep the format returned by the CDN.
 
-The two Headshot/Resume photos now use the supplied originals: `Jacqueline Trinh-Juarez H.PNG` for the primary headshot and `Jacqueline Trinh-Juarez H (1).PNG` for the alternate. Despite their `.PNG` filenames, both originals contain JPEG data, so they are copied directly to the fixed `.jpg` paths without conversion or quality loss. Resource previews contain the complete image at its natural proportions inside matching 3:4 frames, with no trim, cropping, or stretching. Card labels and divider lines align across each row.
+The two Headshot/Resume photos now use the supplied originals: `Jacqueline Trinh-Juarez H.PNG` for the primary headshot and `Jacqueline Trinh-Juarez H (1).PNG` for the alternate. Despite their `.PNG` filenames, both originals contain JPEG data, so they are copied directly to the fixed `.jpg` paths without conversion or quality loss. Matching portrait frames display each complete image at its natural proportions. Card titles and divider lines align across each row.
 
 `src/assets/site-images/sources.json` records each local file's source page, original image URL, download URL, source and local dimensions, and SHA-256 checksum. It also records the three original YouTube links. Existing gallery order is preserved, with repeated source photos included only once per gallery. The former Home slideshow photos remain in `home/home-slideshow/` for reuse, but are no longer displayed or automatically loaded.
 
@@ -52,7 +52,7 @@ The About gallery uses the same continuous reel as the Media studio photos, at u
 4. Do not change the filename; both View and Download will update automatically.
 5. Update `src/assets/site-images/headshot-resume/resume-preview.png` to match.
 
-The current preview and PDF use the same full-page resume image. The PDF also includes selectable text.
+The download uses the supplied PDF with selectable text. The preview is rendered from the full PDF page and centered in a white frame that aligns with the headshots.
 
 ## Text, links, and video URLs
 

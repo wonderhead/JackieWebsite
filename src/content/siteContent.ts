@@ -31,9 +31,7 @@ export interface SiteContent {
     galleryLabel: string
   }
   resources: {
-    eyebrow: string
     heading: string
-    introduction: string
     resumeLabel: string
     primaryHeadshotLabel: string
     alternateHeadshotLabel: string
@@ -114,10 +112,7 @@ export const siteContent: SiteContent = {
     galleryLabel: 'About Jacqueline photo gallery',
   },
   resources: {
-    eyebrow: 'Press materials',
     heading: 'Headshots & resume',
-    introduction:
-      'Open any item in a new tab for a closer look, or use its download link to save a copy.',
     resumeLabel: 'Performance resume',
     primaryHeadshotLabel: 'Headshot 1',
     alternateHeadshotLabel: 'Headshot 2',
