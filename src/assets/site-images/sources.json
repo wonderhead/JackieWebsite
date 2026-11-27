@@ -472,9 +472,9 @@
     {
       "file": "src/assets/site-images/headshot-resume/resume-preview.png",
       "sourceFile": "Supplied resume image",
-      "localDimensions": "1192x1474",
+      "localDimensions": "1201x1478",
       "notes": "Full image at original resolution. The PDF embeds the same pixels.",
-      "sha256": "2a3ec2fb80ce1829c8df4e6122ae719d5fd8a390cc05d23bea5d1642132b560b"
+      "sha256": "2d3b830c9b992c13afb5680a4a7d8690a3918f510c5c22972ec0122d9aab42db"
     }
   ],
   "videos": [
@@ -497,7 +497,7 @@
       "sourceFile": "Supplied resume image",
       "generatedFrom": "src/assets/site-images/headshot-resume/resume-preview.png",
       "notes": "Single-page PDF with the full image and a selectable text layer.",
-      "sha256": "3380eced0d93f806996045a385283991a4c9ba8839bfe345c722f6611ceffe9a"
+      "sha256": "da8f8ea74d6e0d9b9264cbcbc6b08c16a0bce65c6e5f0bc5388bd7dc46811596"
     }
   ]
 }

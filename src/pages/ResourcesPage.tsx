@@ -53,7 +53,9 @@ function ResourceCard({ title, type, href, preview, downloadName, revealDelay }:
 
 export function ResourcesPage() {
   const { resources } = siteContent
-  const resumeUrl = publicAsset(resources.resumePath)
+  // Vite hashes the preview filename so a new preview also refreshes the cached PDF.
+  const previewFilename = resumePreview.slice(resumePreview.lastIndexOf('/') + 1)
+  const resumeUrl = `${publicAsset(resources.resumePath)}?v=${encodeURIComponent(previewFilename)}`
 
   return (
     <div className="resources-page">
